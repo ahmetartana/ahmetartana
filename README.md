@@ -1,12 +1,15 @@
 # Ahmet Artan
 
-I’m a senior software engineer focused on software architecture, frontend platforms, and business workflows. I build React and TypeScript applications and work across the boundary between the UI and .NET services.
+Senior full-stack software engineer focused on software architecture. I build business applications end to end, from React and TypeScript interfaces to .NET APIs, workflow logic, and integrations.
+
+## Featured project
+
+[**Approval Workflow Architecture Reference**](https://github.com/ahmetartana/workflow-architecture-reference) · A small React + ASP.NET Core approval flow. It shows how to model terminal states and handle retries without applying the same decision twice. Includes a system diagram, two architecture decision records, and tests for replay and concurrent decisions.
 
 ## Focus
 
-- **Frontend architecture:** Component boundaries, shared UI patterns, and independent deployment where teams need it.
-- **Workflow systems:** Explicit state transitions, reliable integrations, and observable failure paths.
-- **Engineering practice:** Decision records that explain trade-offs, tests at system boundaries, and repeatable releases.
+- **Application architecture:** Service and UI boundaries, explicit workflow states, and integrations that make failures visible.
+- **Full-stack delivery:** React and TypeScript interfaces, .NET APIs, and changes that teams can test and release safely.
 
 ## How I make architecture decisions
 
